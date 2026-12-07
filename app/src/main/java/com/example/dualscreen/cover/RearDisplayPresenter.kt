@@ -38,7 +38,7 @@ class RearDisplayPresenter<A>(
 
     private var rearArea: WindowAreaInfo? = null
     private var capabilityStatus: WindowAreaCapability.Status =
-        WindowAreaCapability.Status.WINDOW_AREA_STATUS_UNKNOWN
+        WindowAreaCapability.Status.WINDOW_AREA_STATUS_UNSUPPORTED
 
     private var session: WindowAreaSessionPresenter? = null
     private var content: CoverContent? = null
