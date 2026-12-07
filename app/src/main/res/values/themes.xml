@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.DualScreenReader" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="colorPrimary">@color/ink</item>
+        <item name="colorAccent">@color/ink</item>
+    </style>
+</resources>

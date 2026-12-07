@@ -1,0 +1,6 @@
+<resources>
+    <color name="paper">#FFF8F0E3</color>
+    <color name="ink">#FF2B2118</color>
+    <color name="ink_muted">#FF7A6A58</color>
+    <color name="cover_bg">#FF111111</color>
+</resources>

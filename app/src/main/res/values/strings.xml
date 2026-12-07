@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Dual Screen Reader</string>
+    <string name="prev">Previous</string>
+    <string name="next">Next</string>
+    <string name="mirror_to_cover">Show cover on outer screen</string>
+    <string name="page_of">Page %1$d of %2$d</string>
+    <string name="status_folded">Folded: using a single screen</string>
+    <string name="status_unfolded">Unfolded (%1$s)</string>
+    <string name="status_cover_rear">Cover screen active (WindowArea rear display)</string>
+    <string name="status_cover_presentation">Cover screen active (Presentation on display %1$d)</string>
+    <string name="status_cover_off">Cover screen not in use</string>
+    <string name="status_cover_unavailable">No cover display available: %1$s</string>
+</resources>
